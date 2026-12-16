@@ -1,28 +1,47 @@
-# Workshop: README, Write Me! Digital Project Organization and Documentation 
+# README, Write Me! Digital Project Organization and Documentation
 
-This repo is the home for DataLab's "README, Write Me! Digital Project Organization and Documentation" workshop which introduces learners to metadata and best practices for data documentation and project organization.
+_[UC Davis DataLab][datalab]_  
+_Winter 2021_  
+_Author(s): Victoria Farrar, Pamela Reynolds_  
+_Maintainer: Pamela Reynolds <<plreynolds@ucdavis.edu>>_
 
-### Maintainers
-* Pamela Reynolds, UC Davis DataLab
+The reader for this workshop is [here][reader].
 
-### Links
+This workshop covers best practices for organizing and documenting digital
+projects for robust, reproducible research. Topics include data documentation,
+metadata at the data and project level, and how to organize file directories.
+After the workshop, learners will be able to write a README for a data-driven
+project, design a data dictionary (codebook) for a dataset, and use a workflow
+diagram to describe how their data is gathered, cleaned, and analyzed. The
+workshop includes a studio portion where learners start documenting their own
+research projects.
 
-Workshop reader: https://ucdavisdatalab.github.io/workshop_how-to-data-documentation/
+The [slides][slides], README and data dictionary templates, and the Bechdel
+test demo project used in the workshop are in the `docs/` folder.
 
-Event registration page: https://datalab.ucdavis.edu/eventscalendar/readme-write-me/
+## Updating the Reader
 
-### Protocols
+The reader is a single R Markdown file, `index.Rmd`, built with the
+[readthedown][readthedown] theme from the rmdformats package. To make changes:
 
-The course reader is a live webpage, hosted through GitHub, where you can enter curriculum content and post it to a public-facing site for learners. Supplementary examples for other readings are also appropriate, but please refrain from using it as a space to host slides.
+1. Install the R packages `rmarkdown` and `rmdformats`.
+2. Edit `index.Rmd`. Put images in `img/`.
+3. Run `gen_html.R` from the repo folder. It renders `index.Rmd` to
+   `docs/index.html`.
+4. Commit and push both `index.Rmd` and `docs/index.html`. The live site is
+   served from the `docs/` folder on `main`, so it updates once the push goes
+   through.
 
-To make alterations to the reader, download this repo and open both index.Rmd and gen_html.R. You should enter your text, links, and any supporting media directly into index.Rmd; use gen_html.R (which is a single line of code) to generate a new index.html page. This latter file lives under the docs directory. Once you have made your changes, commit and push both index.Rmd and docs/index.html. The live web page will update accordingly.
+If you notice learners having trouble with part of the workshop, please open an
+issue so it can be addressed next time. Issues are public, so don't include
+names or other personal information.
 
-Follow the established style and formatting conventions in index.Rmd, including those for linking to media on the ds.lib server. On the ds.lib server, the course media directory is in the public-facing portion of the DataLab website (ds.lib.ucdavis.edu). Outbound URLs that point to course media should be given their own, sequentially numbered variable in the header (url1, url2, ... url26, etc.) and should then be called from that variable in the body text of index.Rmd.
+## License
 
-### Issue tracking
+The reader is licensed under [CC BY-NC-SA 4.0][license].
 
-If, as you're teaching, you notice students having trouble with a sequence of commands, a workflow configuration, or the particular setup of their machines, please make note of this. We'd like to keep track of these problems so that the next time this content is taught, they can be used as a reference. Please be mindful that the issues are publically hosted; specific examples and any PII are prohibited.
-
-### Misc
-
-This workshop uses a customization of the template provided by Read the Down: https://github.com/juba/rmdformats#readthedown
+[datalab]: https://datalab.ucdavis.edu/
+[reader]: https://ucdavisdatalab.github.io/workshop_how-to-data-documentation/
+[slides]: https://ucdavisdatalab.github.io/workshop_how-to-data-documentation/2021-03-04_datadoc-workshop_slides.pdf
+[readthedown]: https://github.com/juba/rmdformats
+[license]: https://creativecommons.org/licenses/by-nc-sa/4.0/
